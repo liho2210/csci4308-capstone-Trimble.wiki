@@ -1,7 +1,7 @@
 9/17/21 - sponsor/TA
 
-Decided to meet once a week, 8:30am on Fridays
-Python3 will be our coding platform
+- Decided to meet once a week, 8:30am on Fridays
+- Python3 will be our coding platform
 AWS services
 No need for documentation early on
 End of project we will present to Trimble cloud team
