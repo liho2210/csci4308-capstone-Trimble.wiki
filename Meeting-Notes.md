@@ -101,3 +101,39 @@ Todo:
 - Share github/drive
 - Define roles
 - Finish requirements document
+
+
+12/1/21
+
+- Requirements
+- Use cases detail
+- Notifications
+- Record in table
+- Sms 
+- Nomenclature
+- Single user
+- For now
+- Non functional
+- Framework django/flask
+- New section for topics ( ex technology, service resources, user auth )
+- Serverless?
+- Db 
+- packages/frameworks etc
+- Geojson
+- Meet on Friday to discuss agenda for spring
+- Remove Ben from anything trimble related
+
+12/3/21
+
+- Review requirements for final touches
+- Consider notes from Trimble Jake
+- Project plan
+- Emails preferred for sponsor communication
+- Milestones
+- Settle technologies
+- Implementation approach
+- API
+- Display
+- Documentation
+- Deliverables 
+
