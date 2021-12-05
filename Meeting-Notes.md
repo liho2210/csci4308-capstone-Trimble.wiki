@@ -108,12 +108,8 @@ Todo:
 - Requirements
 - Use cases detail
 - Notifications
-- Record in table
-- Sms 
 - Nomenclature
-- Single user
-- For now
-- Non functional
+- Single user for now
 - Framework django/flask
 - New section for topics ( ex technology, service resources, user auth )
 - Serverless?
